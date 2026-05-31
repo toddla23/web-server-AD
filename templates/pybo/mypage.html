@@ -1,0 +1,35 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<div class="container my-3">
+
+    <h2>마이페이지</h2>
+
+    <table class="table">
+
+        <tr>
+            <th>작성 질문 수</th>
+            <td>{{ statistics.question_count }}</td>
+        </tr>
+
+        <tr>
+            <th>작성 답변 수</th>
+            <td>{{ statistics.answer_count }}</td>
+        </tr>
+
+        <tr>
+            <th>북마크 수</th>
+            <td>{{ statistics.bookmark_count }}</td>
+        </tr>
+
+        <tr>
+            <th>받은 추천 수</th>
+            <td>{{ statistics.received_vote_count }}</td>
+        </tr>
+
+    </table>
+
+</div>
+
+{% endblock %}
